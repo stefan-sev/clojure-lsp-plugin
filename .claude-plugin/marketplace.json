@@ -1,0 +1,33 @@
+{
+  "name": "clojure-lsp-plugin",
+  "description": "Clojure & ClojureScript language server integration for enhanced code intelligence",
+  "owner": {
+    "name": "Stefan Sevelda",
+    "email": "stefan.sevelda@example.com"
+  },
+  "plugins": [
+    {
+      "name": "clojure-lsp",
+      "description": "Clojure/ClojureScript language server for code intelligence and refactoring",
+      "version": "1.0.0",
+      "author": {
+        "name": "Stefan Sevelda",
+        "email": "stefan.sevelda@example.com"
+      },
+      "source": "./plugins/clojure-lsp",
+      "category": "development",
+      "strict": false,
+      "lspServers": {
+        "clojure-lsp": {
+          "command": "clojure-lsp",
+          "extensionToLanguage": {
+            ".clj": "clojure",
+            ".cljs": "clojure",
+            ".cljc": "clojure",
+            ".edn": "clojure"
+          }
+        }
+      }
+    }
+  ]
+}
